@@ -1,0 +1,11 @@
+<template>
+    <lightning-datatable
+        key-field="Name"
+        data={productos}
+        columns={columns}
+        hide-checkbox-column="false"
+        onsave={handleRowSelection}
+        show-row-number-column
+    >
+    </lightning-datatable>
+</template>
